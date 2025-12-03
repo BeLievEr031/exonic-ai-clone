@@ -42,8 +42,8 @@ const Careers = () => {
       <div className="mt-8 md:mt-12 pt-6 md:pt-8 border-t border-[#2a2a2a]">
         <p className="text-gray-400 text-sm md:text-base">
           To apply, reach out to{" "}
-          <a href="mailto:join@exonic.ai" className="text-blue-400 hover:underline">
-            join@exonic.ai
+          <a href="mailto:join@exonic.bio" className="text-blue-400 hover:underline">
+            join@exonic.bio
           </a>
         </p>
       </div>
